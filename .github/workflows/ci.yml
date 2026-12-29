@@ -1,4 +1,4 @@
-name: TicketRouter CI
+name: ticketRouter CI
 
 on:
   push:
